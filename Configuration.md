@@ -10,7 +10,7 @@ Create an empty json file called ./config/local.json or copy ./config/default.js
 
 All settings in local.json will override the default.json settings.
 
-```json
+```js
 {
   // MQTT Connection settings.
   // Possible to use MQTT client properties
