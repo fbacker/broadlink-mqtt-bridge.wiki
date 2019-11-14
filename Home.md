@@ -11,3 +11,5 @@ The Admin GUI is used to record RF / IR Signals that is then played by sending M
 - Node > 8 (installed on RPI OpenHAB)
 - MQTT (mosquitto in OpenHAB)
 - Broadlink device e.g. RM 3 PRO
+
+[[https://github.com/fbacker/broadlink-mqtt-bridge.wiki.git/blob/master/img/gui.png|alt=gui]]
