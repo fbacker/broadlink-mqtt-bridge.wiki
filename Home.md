@@ -16,4 +16,4 @@ Read the wiki https://github.com/fbacker/broadlink-mqtt-bridge/wiki
 - MQTT (mosquitto in OpenHAB)
 - Broadlink device e.g. RM 3 PRO
 
-![admin gui](https://github.com/fbacker/broadlink-mqtt-bridge.wiki/raw/master/img/gui.png)
+![admin gui](https://raw.githubusercontent.com/fbacker/broadlink-mqtt-bridge/master/github/gui.png)
