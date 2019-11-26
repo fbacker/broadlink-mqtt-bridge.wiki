@@ -1,5 +1,3 @@
-# Multiple devices
-
 If having multiple devices all MQTT messages will be broadcast from all devices.
 
 When wanting to send to a specific device, the device id needs to be added.

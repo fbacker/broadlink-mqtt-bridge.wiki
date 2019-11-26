@@ -1,5 +1,3 @@
-# Installation
-
 There is a couple of ways to get the service to work.
 
 - [RPI Auto](#Raspberry-PI-AutoInstaller)

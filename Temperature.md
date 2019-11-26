@@ -1,5 +1,3 @@
-# Read Temperatures
-
 It's possible to request the temperature of certain broadlink devices. You can either use the button in the GUI or publish an MQTT topic to `broadlink/internal` with the message `temperature`.
 
 ```

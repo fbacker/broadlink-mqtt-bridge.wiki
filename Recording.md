@@ -1,5 +1,3 @@
-# Recording
-
 To send a command we first need to record it. Browse to the web gui.
 
 ## Record the first message

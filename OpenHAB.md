@@ -1,5 +1,3 @@
-# OpenHAB Configuration
-
 To control the devices we need to setup a thing (MQTT), items (what to control) and sitemap (GUI control).
 
 **NOTE:** MQTT Binding must be installed.
@@ -98,4 +96,41 @@ Frame label="Heater" {
     Selection item=HeaterMode mappings=[auto="Auto", cool="Cool", dry="Dry", fan="Fan", heat="Heat", low="Low"]
     Setpoint item=HeaterTemperature label="Temperature [%d]" minValue=16 maxValue=29 step=1
 }
+```
+
+## Upgrade from v1
+
+Looking at old example of an items file the structure did follow setting files in device folders. If you followed this you don't need to move your files.
+
+Note that you also do not need to re-record any of the actions from v1.
+
+```js
+// OLD v1 of MQTT binding and broadlink v1
+// items/gui.items
+Switch OutdoorLight1 "Outdoor Porch" {mqtt=">[mqtt:broadlink/switches/outdoor/garden1/on:command:ON:play],>[mqtt:broadlink/switches/outdoor/garden1/off:command:OFF:play]"}
+```
+
+This will result in the new MQTT 2 binding:
+
+```js
+// things/mqtt.things
+Bridge  mqtt:broker:mybroker [
+        host="127.0.0.1",
+        secure=false,
+        port=1883,
+        clientid="OpenHAB"
+    ]
+
+    Thing topic nexa "Nexa Devices" {
+    Channels:
+        Type switch : garden1 "Garden 1" [
+            commandTopic="broadlink/switches/outdoor/garden1",
+            stateTopic="broadlink/switches/outdoor/garden1",
+            on="ON",
+            off="OFF"
+        ]
+    }
+
+// items/gui.items
+Switch NexaOutdoor1 "Outdoor Garden" { channel="mqtt:topic:mybroker:nexa:garden1" }
 ```

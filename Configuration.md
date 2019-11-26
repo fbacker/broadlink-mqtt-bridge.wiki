@@ -1,5 +1,3 @@
-# Configuration
-
 It's possible to override the default values to customize.
 
 Create an empty json file called ./config/local.json or copy ./config/default.json.
