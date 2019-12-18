@@ -10,6 +10,13 @@ All settings in local.json will override the default.json settings.
 
 ```js
 {
+
+  // Log output level.
+  // To get more debugging information, change to: "debug"
+  "logging": {
+    "level": "info"
+  },
+
   // MQTT Connection settings.
   // Possible to use MQTT client properties
   // https://www.npmjs.com/package/mqtt#client
