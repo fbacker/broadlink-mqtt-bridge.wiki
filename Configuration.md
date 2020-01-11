@@ -11,10 +11,12 @@ All settings in local.json will override the default.json settings.
 ```js
 {
 
-  // Log output level.
-  // To get more debugging information, change to: "debug"
+  // Log output.
   "logging": {
-    "level": "info"
+    // Log level: get more info with: "debug"
+    "level": "info",
+    // Set to disable to not send crash logs to remote service
+    "remote": true
   },
 
   // MQTT Connection settings.
