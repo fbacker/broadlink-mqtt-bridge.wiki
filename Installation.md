@@ -62,4 +62,27 @@ crontab -e
 
 ## Docker
 
-Will be back. Anyone using this for home automation?
+Running a docker is simple and clutter free. Add path for config and commands. Running as host will use the computers port 3000, 3001.
+
+```bash
+#Volume /config : folder with a local.json configuration file
+#Volume /commands : folder with commands
+docker run --network=host \
+  -v "$PWD/config:/config" \
+  -v "$PWD/commands:/commands" \
+  fbacker/broadlink-mqtt-bridge
+```
+
+### Docker Compose
+
+```yml
+version: "3.7"
+services:
+  broadlink-mqtt-bridge:
+    image: "fbacker/broadlink-mqtt-bridge"
+    restart: always
+    network_mode: host
+    volumes:
+      - "$PWD/config:/config"
+      - "$PWD/commands:/commands"
+```
