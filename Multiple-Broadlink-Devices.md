@@ -26,3 +26,15 @@ Type switch : outdoor1 "Outdoor 1" [
     off="OFF"
 ]
 ```
+
+## Naming devices
+
+It's possible to name device based on id. In the local config file by setting **ID : Name**.
+
+```json
+{
+  "devices": {
+    "780f7717ea86": "Livingroom"
+  }
+}
+```
