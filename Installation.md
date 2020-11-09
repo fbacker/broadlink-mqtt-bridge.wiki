@@ -9,13 +9,14 @@ There is a couple of ways to get the service to work.
 Auto install new or upgrade the project to latest version. You will have the option to allow auto startup at boot.
 
 ```bash
+# Go to folder where to install, e.g. home directory
+# This will create and install in ~/broadlink-mqtt-bridge
+cd ~/
+
 # Run on RPI
 bash -c "$(curl -sL https://raw.githubusercontent.com/fbacker/broadlink-mqtt-bridge/master/installers/raspberry.sh)"
 
 #ISSUES? Run above with 'sudo'
-
-# Install location:
-# /srv/openhab2-conf/broadlink-mqtt-bridge/
 ```
 
 If auto startup is installed you can control the service with:
@@ -59,7 +60,7 @@ Autostart on linux
 
 ```js
 crontab -e
-@reboot cd /srv/openhab2-conf/broadlink-mqtt-bridge && npm run production < /dev/null &
+@reboot cd /path-to-service/broadlink-mqtt-bridge && npm run production < /dev/null &
 ```
 
 ## Docker
