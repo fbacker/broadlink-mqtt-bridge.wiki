@@ -12,6 +12,8 @@ Auto install new or upgrade the project to latest version. You will have the opt
 # Go to folder where to install, e.g. home directory
 # This will create and install in ~/broadlink-mqtt-bridge
 cd ~/
+# NOTE: If you have been running old auto installer, goto folder
+# cd /srv/openhab2-conf/
 
 # Run on RPI
 bash -c "$(curl -sL https://raw.githubusercontent.com/fbacker/broadlink-mqtt-bridge/master/installers/raspberry.sh)"
